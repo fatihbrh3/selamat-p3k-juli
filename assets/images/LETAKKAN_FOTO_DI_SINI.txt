@@ -1,0 +1,7 @@
+Letakkan 3 foto kenangan liburan di Bandung bersama Juli di folder ini dengan nama file:
+- foto-1.jpg
+- foto-2.jpg
+- foto-3.jpg
+
+Format yang didukung: .jpg (atau .jpeg / .png / .webp — jika beda ekstensi, ubah nama file di index.html).
+Ukuran disarankan: orientasi kotak (1:1) atau potret/lanskap rasio 4:5 agar pas di bingkai polaroid, maksimal sekitar 1–2 MB per foto supaya website cepat dibuka.

@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Untuk Juli — Selamat Selesai P3K</title>
+  <meta name="description"
+    content="Ucapan selamat hangat untuk Juli, Si Perempuan Berkacamata Teduh, atas selesainya mata kuliah wajib P3K sebagai salah satu syarat kelulusan di Universitas Pendidikan Indonesia, serta semangat menuju skripsi." />
+  <meta name="theme-color" content="#E8F2F9" />
+
+  <!-- Favicon kacamata teduh biru pastel -->
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23DCEBF6'/%3E%3Ccircle cx='21' cy='33' r='9' fill='%23F7FBFE' stroke='%232D5270' stroke-width='3'/%3E%3Ccircle cx='43' cy='33' r='9' fill='%23F7FBFE' stroke='%232D5270' stroke-width='3'/%3E%3Cpath d='M30 32c1-2 3-2 4 0' fill='none' stroke='%232D5270' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M9 30l3 2M55 30l-3 2' stroke='%232D5270' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M18 30l3-2M40 30l3-2' stroke='%237FB0CE' stroke-width='2' stroke-linecap='round'/%3E%3Cpath d='M32 14l1.2 3.3L36.5 19l-3.3 1.2L32 23.5l-1.2-3.3L27.5 19l3.3-1.2z' fill='%23E3B873'/%3E%3C/svg%3E" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- Kanvas partikel halus saat menekan bintang di luar langit malam / confetti kecil -->
+  <canvas id="sparkle-overlay" aria-hidden="true"></canvas>
+
+  <!-- Amplop Pembuka (untuk membuka pengalaman & izin putar musik otomatis) -->
+  <div id="opening-cover" class="opening-cover" role="dialog" aria-modal="true" aria-labelledby="cover-title">
+    <div class="cover-bg-bubbles" aria-hidden="true">
+      <span class="bubble b1"></span>
+      <span class="bubble b2"></span>
+      <span class="bubble b3"></span>
+    </div>
+    <div class="envelope-card">
+      <div class="envelope-stamp" aria-hidden="true">
+        <svg viewBox="0 0 88 44" width="64" height="32" fill="none">
+          <circle cx="24" cy="22" r="14" fill="#EFF6FC" stroke="#2D5270" stroke-width="2.6" />
+          <circle cx="64" cy="22" r="14" fill="#EFF6FC" stroke="#2D5270" stroke-width="2.6" />
+          <path d="M38 20.5c3-4 9-4 12 0" stroke="#2D5270" stroke-width="2.6" stroke-linecap="round" />
+          <path d="M5 17l5 3.5M83 17l-5 3.5" stroke="#2D5270" stroke-width="2.6" stroke-linecap="round" />
+          <path d="M18 17c2-2 5-3 7.5-2.5M58 17c2-2 5-3 7.5-2.5" stroke="#85B6D4" stroke-width="2.2"
+            stroke-linecap="round" />
+          <circle cx="29" cy="18" r="1.4" fill="#E3B873" />
+          <circle cx="69" cy="18" r="1.4" fill="#E3B873" />
+        </svg>
+      </div>
+      <p class="cover-eyebrow">SEBUAH SURAT KECIL</p>
+      <h1 id="cover-title" class="cover-title">Untuk Juli,<br /><span>Si Perempuan Berkacamata Teduh</span></h1>
+      <p class="cover-sub">Ada ucapan kecil dan langit penuh bintang untuk merayakan selesainya P3K-mu.</p>
+      <div class="cover-actions">
+        <button id="open-letter-btn" class="btn btn-primary btn-lg" type="button">
+          Buka Ucapan
+          <svg viewBox="0 0 20 20" width="16" height="16" fill="none" aria-hidden="true">
+            <path d="M10 2.5l1.8 4.9 4.9 1.8-4.9 1.8L10 16l-1.8-5-4.9-1.8 4.9-1.8L10 2.5z" fill="currentColor" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <main id="top">
+    <!-- HERO SECTION -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="hero-decor" aria-hidden="true">
+        <div class="cloud cloud-1"></div>
+        <div class="cloud cloud-2"></div>
+        <div class="soft-orbit orbit-1"></div>
+        <div class="soft-orbit orbit-2"></div>
+        <span class="floating-star fs-1">✦</span>
+        <span class="floating-star fs-2">✧</span>
+        <span class="floating-star fs-3">✦</span>
+        <span class="floating-star fs-4">·</span>
+      </div>
+
+      <div class="container hero-content">
+        <div class="badge-pill reveal">
+          <span class="badge-dot" aria-hidden="true"></span>
+          <span>Mata Kuliah Wajib P3K Selesai • Syarat Kelulusan UPI</span>
+        </div>
+
+        <!-- Ilustrasi SVG Utama: Kacamata Teduh di Atas Langit Laut Pastel -->
+        <div class="hero-illustration reveal" aria-hidden="true">
+          <svg viewBox="0 0 360 185" class="glasses-hero-svg" fill="none">
+            <defs>
+              <linearGradient id="lensGradL" x1="40" y1="45" x2="155" y2="145" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#DDF0FA" stop-opacity="0.92" />
+                <stop offset="55%" stop-color="#B9D9ED" stop-opacity="0.62" />
+                <stop offset="100%" stop-color="#7EAED0" stop-opacity="0.52" />
+              </linearGradient>
+              <linearGradient id="lensGradR" x1="205" y1="45" x2="320" y2="145" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#DCEEF9" stop-opacity="0.92" />
+                <stop offset="55%" stop-color="#B3D5EB" stop-opacity="0.65" />
+                <stop offset="100%" stop-color="#72A4C7" stop-opacity="0.55" />
+              </linearGradient>
+              <linearGradient id="waveRing" x1="0" y1="0" x2="360" y2="0" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#C6DFEE" stop-opacity="0.2" />
+                <stop offset="50%" stop-color="#8CB8D6" stop-opacity="0.65" />
+                <stop offset="100%" stop-color="#C6DFEE" stop-opacity="0.2" />
+              </linearGradient>
+              <clipPath id="clipLeftLens">
+                <circle cx="110" cy="96" r="56" />
+              </clipPath>
+              <clipPath id="clipRightLens">
+                <circle cx="250" cy="96" r="56" />
+              </clipPath>
+            </defs>
+
+            <!-- Halo lembut di belakang kacamata -->
+            <ellipse cx="180" cy="100" rx="158" ry="62" fill="#E3F0F9" opacity="0.7" />
+            <path d="M20 132c45-22 92 14 160-8s112 10 160-6" stroke="url(#waveRing)" stroke-width="2"
+              stroke-linecap="round" />
+
+            <!-- Bintang-bintang halus di luar bingkai -->
+            <g class="svg-twinkle">
+              <path d="M180 22l2.4 6.6 6.6 2.4-6.6 2.4L180 40l-2.4-6.6-6.6-2.4 6.6-2.4L180 22z" fill="#DFB878" />
+              <circle cx="48" cy="48" r="2.8" fill="#8BB7D4" />
+              <circle cx="316" cy="46" r="3" fill="#E2C38F" />
+              <path d="M324 142l1.6 4.4 4.4 1.6-4.4 1.6-1.6 4.4-1.6-4.4-4.4-1.6 4.4-1.6 1.6-4.4z" fill="#7EAED0" />
+              <path d="M36 140l1.4 3.6 3.6 1.4-3.6 1.4-1.4 3.6-1.4-3.6-3.6-1.4 3.6-1.4 1.4-3.6z" fill="#DFB878"
+                opacity="0.85" />
+            </g>
+
+            <!-- Gagang samping -->
+            <path d="M54 88L24 76c-4-1.5-7 1-7 4.5" stroke="#2D5270" stroke-width="4.5" stroke-linecap="round" />
+            <path d="M306 88l30-12c4-1.5 7 1 7 4.5" stroke="#2D5270" stroke-width="4.5" stroke-linecap="round" />
+
+            <!-- Lensa kiri dengan pantulan ombak & bintang -->
+            <circle cx="110" cy="96" r="56" fill="url(#lensGradL)" />
+            <g clip-path="url(#clipLeftLens)">
+              <path d="M46 120c22-14 40 8 64-6s38 8 62-4v52H46v-42z" fill="#6D9FC0" opacity="0.32" />
+              <path d="M46 132c20-10 42 8 66-2s42 6 60-4v36H46v-30z" fill="#3D6B8E" opacity="0.22" />
+              <path d="M68 62c14-12 34-16 48-10" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"
+                opacity="0.65" />
+              <path d="M74 75c6-4 14-6 20-4" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" opacity="0.5" />
+              <!-- Mini bulan sabit -->
+              <path d="M126 68a10 10 0 1 0 11 14 8 8 0 1 1-11-14z" fill="#FFF7E4" opacity="0.9" />
+            </g>
+            <circle cx="110" cy="96" r="56" stroke="#2B4E6B" stroke-width="5" />
+            <circle cx="110" cy="96" r="50.5" stroke="#6E9FBF" stroke-width="1.2" opacity="0.5" />
+
+            <!-- Lensa kanan dengan pantulan langit & bintang jatuh kecil -->
+            <circle cx="250" cy="96" r="56" fill="url(#lensGradR)" />
+            <g clip-path="url(#clipRightLens)">
+              <path d="M186 122c24-12 40 10 66-4s38 8 62-4v48H186v-40z" fill="#6294B7" opacity="0.3" />
+              <path d="M186 135c20-8 44 6 68-4s40 8 60-2v34H186v-28z" fill="#355F80" opacity="0.24" />
+              <path d="M210 62c14-12 34-16 48-10" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"
+                opacity="0.6" />
+              <!-- Pantulan bintang jatuh -->
+              <path d="M278 68l-28 24" stroke="#FFF9E8" stroke-width="2.2" stroke-linecap="round" opacity="0.88" />
+              <circle cx="249" cy="93" r="3" fill="#FFFDF4" />
+              <circle cx="228" cy="108" r="1.8" fill="#FFFFFF" opacity="0.85" />
+              <circle cx="274" cy="98" r="1.5" fill="#FFF7E0" opacity="0.8" />
+            </g>
+            <circle cx="250" cy="96" r="56" stroke="#2B4E6B" stroke-width="5" />
+            <circle cx="250" cy="96" r="50.5" stroke="#6E9FBF" stroke-width="1.2" opacity="0.5" />
+
+            <!-- Jembatan tengah kacamata -->
+            <path d="M166 91c7-11 21-11 28 0" stroke="#2B4E6B" stroke-width="5" stroke-linecap="round" />
+            <!-- Engsel aksen champagne -->
+            <circle cx="56" cy="89" r="3.2" fill="#DFB878" />
+            <circle cx="304" cy="89" r="3.2" fill="#DFB878" />
+          </svg>
+        </div>
+
+        <h1 id="hero-heading" class="hero-title reveal">
+          Selamat, <span>Juli</span>
+        </h1>
+        <p class="hero-nickname reveal">Si Perempuan Berkacamata Teduh</p>
+        <p class="hero-lead reveal">
+          Satu langkah penting menuju kelulusan sudah kamu lewati dengan luar biasa. Terima kasih sudah berjuang sepenuh
+          hati menyelesaikan mata kuliah wajib Program Penguatan Profesional Kependidikan (P3K) sebagai salah satu
+          syarat kelulusan di Universitas Pendidikan Indonesia.
+        </p>
+
+        <div class="hero-actions reveal">
+          <button type="button" class="btn btn-primary" id="hero-meteor-btn">
+            Lihat Hujan Bintang ✦
+          </button>
+          <a href="#surat" class="btn btn-soft">
+            Baca Surat Kecil
+          </a>
+        </div>
+
+        <p class="hero-tip reveal">
+          Pssst... coba gulir sedikit ke bawah lalu ketuk langit birunya ya.
+        </p>
+      </div>
+    </section>
+
+    <!-- LANGIT BINTANG JATUH INTERAKTIF -->
+    <section id="langit-bintang" class="sky-section" aria-labelledby="sky-title">
+      <!-- Ombak halus dari Hero (#cde3f2) masuk ke langit laut malam -->
+      <div class="wave-divider wave-top" aria-hidden="true">
+        <svg viewBox="0 0 1440 100" preserveAspectRatio="none">
+          <path d="M0,40 C260,96 520,2 820,56 C1080,102 1280,20 1440,52 L1440,0 L0,0 Z" fill="#CDE3F2" />
+        </svg>
+      </div>
+
+      <div class="sky-stage" id="sky-stage">
+        <canvas id="shooting-star-canvas"
+          aria-label="Langit bintang jatuh interaktif. Ketuk di mana saja untuk membuat bintang jatuh."></canvas>
+
+        <!-- Lapisan konten di atas kanvas (pointer-events: none di luar tombol supaya ketuk langit selalu kena) -->
+        <div class="sky-overlay">
+          <div class="sky-header">
+            <span class="sky-kicker">LANGIT MALAM UNTUK JULI</span>
+            <h2 id="sky-title">Ketuk Langitnya, Buat Bintang Jatuh</h2>
+            <p>
+              Sentuh atau klik di mana saja di langit biru ini untuk meluncurkan bintang jatuh — atau tekan tombol di
+              bawah untuk hujan bintang yang banyak.
+            </p>
+          </div>
+
+          <div class="wish-toast" id="wish-toast" aria-live="polite">
+            <span class="wish-dot" aria-hidden="true">✦</span>
+            <span id="wish-text">Ketuk langit di atas untuk mengirim doa pertamamu…</span>
+          </div>
+
+          <div class="sky-controls">
+            <button type="button" class="btn btn-sky-soft" id="btn-single-star">
+              Kirim 1 Bintang ✦
+            </button>
+            <button type="button" class="btn btn-sky-primary" id="btn-meteor-shower">
+              Hujan Bintang ✨
+            </button>
+            <div class="star-counter" id="star-counter" aria-live="polite">
+              <strong id="star-count-num">0</strong> bintang jatuh
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Ombak keluar ke bagian perjalanan kecil (#f8fbfe) -->
+      <div class="wave-divider wave-bottom" aria-hidden="true">
+        <svg viewBox="0 0 1440 100" preserveAspectRatio="none">
+          <path d="M0,58 C240,8 500,98 780,46 C1060,-4 1260,82 1440,34 L1440,100 L0,100 Z" fill="#F8FBFE" />
+        </svg>
+      </div>
+    </section>
+
+    <!-- TIMELINE SINGKAT PERJALANAN -->
+    <section class="journey-section" aria-labelledby="journey-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">PERJALANAN KECIL</span>
+          <h2 id="journey-title">Dari Ruang Kelas ke Bab Baru</h2>
+        </div>
+
+        <div class="journey-grid">
+          <article class="journey-card reveal">
+            <span class="journey-num">01</span>
+            <div class="journey-icon" aria-hidden="true">
+              <svg viewBox="0 0 36 36" width="28" height="28" fill="none">
+                <path d="M6 10.5c4-2 8-2 12 0v17c-4-2-8-2-12 0v-17zM30 10.5c-4-2-8-2-12 0v17c4-2 8-2 12 0v-17z"
+                  stroke="currentColor" stroke-width="2" stroke-linejoin="round" fill="#DCECF7" />
+              </svg>
+            </div>
+            <h3>Belajar & Mengajar</h3>
+            <p>Menjalani mata kuliah wajib P3K dengan sabar, hangat, dan penuh cerita baru dari ruang kelas.</p>
+          </article>
+
+          <article class="journey-card reveal journey-card-featured">
+            <span class="journey-num">02</span>
+            <div class="journey-icon" aria-hidden="true">
+              <svg viewBox="0 0 36 36" width="28" height="28" fill="none">
+                <path d="M18 5l3.6 7.8 8.4 1-6.2 5.8 1.6 8.4L18 23.8 10.6 28l1.6-8.4L6 13.8l8.4-1L18 5z"
+                  stroke="currentColor" stroke-width="2" stroke-linejoin="round" fill="#F6E5C3" />
+              </svg>
+            </div>
+            <h3>Syarat P3K Tuntas</h3>
+            <p>Salah satu mata kuliah wajib sebagai syarat kelulusan di UPI akhirnya selesai dengan penuh bangga.</p>
+          </article>
+
+          <article class="journey-card reveal">
+            <span class="journey-num">03</span>
+            <div class="journey-icon" aria-hidden="true">
+              <svg viewBox="0 0 36 36" width="28" height="28" fill="none">
+                <path d="M7 27c5-6 10-8 16-8l5-10-4 12 3 4-10-2c-4 1-7 2-10 4z" stroke="currentColor" stroke-width="2"
+                  stroke-linejoin="round" fill="#D5E8F5" />
+                <path d="M8 29c5-3 11-3 17-1" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3>Menyambut Skripsi</h3>
+            <p>Tarik napas pelan dulu, istirahat secukupnya, lalu kita langkah satu per satu menuju toga.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SURAT KECIL UNTUK JULI -->
+    <section id="surat" class="letter-section" aria-labelledby="letter-title">
+      <div class="container">
+        <div class="letter-wrapper reveal">
+          <span class="washi-tape tape-left" aria-hidden="true"></span>
+          <span class="washi-tape tape-right" aria-hidden="true"></span>
+
+          <div class="letter-paper">
+            <div class="letter-header">
+              <span class="letter-stamp-mini">UPI • MATKUL WAJIB P3K SELESAI</span>
+              <span class="letter-date">Sebuah catatan hangat</span>
+            </div>
+
+            <h2 id="letter-title" class="letter-greeting">Hai, Juli…</h2>
+
+            <div class="letter-body">
+              <p>
+                Selamat ya, <strong>Si Perempuan Berkacamata Teduh</strong>, karena akhirnya resmi menuntaskan mata
+                kuliah wajib Program Penguatan Profesional Kependidikan (P3K) sebagai salah satu syarat kelulusan di
+                Universitas Pendidikan Indonesia.
+              </p>
+              <p>
+                Aku tahu perjalanan itu nggak selalu ringan. Ada pagi yang buru-buru, pikiran yang penuh dengan rencana
+                mengajar, laporan yang menumpuk, dan rasa lelah yang kadang cuma bisa kamu simpan diam-diam. Tapi kamu
+                tetap melewatinya dengan caramu yang tenang, lembut, dan nggak gampang menyerah.
+              </p>
+              <p>
+                Di balik kacamata yang selalu terlihat teduh itu, ada sosok hebat yang baru saja menuntaskan satu tahap
+                penting menuju kelulusan. Aku bangga sekali sama kamu, Juli. Sungguh.
+              </p>
+              <p>
+                Sekarang, waktunya kamu kasih ruang buat istirahat sebentar. Nikmati lega yang memang pantas kamu
+                rasakan. Setelah itu, untuk persiapan <strong>skripsi</strong> nanti, jangan buru-buru dan jangan merasa
+                sendirian ya. Pelan-pelan saja — satu paragraf, satu revisi, satu hari pada satu waktu. Aku yakin kamu
+                pasti bisa, dan aku siap selalu ada di sampingmu buat nemenin prosesnya.
+              </p>
+            </div>
+
+            <div class="letter-signoff">
+              <p>Dengan rasa bangga dan sayang,</p>
+              <p class="signature">Dari Laud, yang selalu mendukungmu ♡</p>
+            </div>
+
+            <!-- Catatan kecil terlipat (interaktif) -->
+            <div class="ps-wrapper">
+              <button type="button" class="ps-toggle" id="ps-toggle" aria-expanded="false" aria-controls="ps-note">
+                <span>P.S. Ada catatan kecil tambahan</span>
+                <svg viewBox="0 0 20 20" width="16" height="16" fill="none" aria-hidden="true">
+                  <path d="M5 7.5l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+              </button>
+              <div id="ps-note" class="ps-note" hidden>
+                <p>
+                  Kalau nanti pas ngerjain skripsi mulai capek atau suntuk, berhenti sebentar, minum air putih, lepas
+                  kacamata sejenak buat istirahat mata, terus kabarin aku ya. Kita cari udara segar atau jajan yang kamu
+                  suka. Deal?
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALERI POLAROID -->
+    <section id="galeri" class="gallery-section" aria-labelledby="gallery-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">3 HARI DI BANDUNG</span>
+          <h2 id="gallery-title">Album Potret Kecil<br />Laud &amp; Juli 🌊👓✨</h2>
+          <p class="section-desc">
+            Potret kecil dari waktu aku datang ke Bandung untuk liburan tiga hari bareng kamu. Singkat, hangat, dan
+            selalu pengin diulang. Ketuk fotonya untuk melihat lebih dekat.
+          </p>
+        </div>
+
+        <div class="polaroid-grid" id="polaroid-grid">
+          <!-- Foto 1 -->
+          <figure class="polaroid tilt-left reveal" data-index="0"
+            data-caption="Akhirnya sampai di Bandung. Rasanya senang sekali bisa lihat senyum di balik kacamata teduhmu secara langsung lagi."
+            data-tag="Hari 01" tabindex="0" role="button" aria-label="Buka potret hari pertama di Bandung">
+            <span class="polaroid-tape" aria-hidden="true"></span>
+            <div class="polaroid-frame">
+              <img src="assets/images/foto-1.jpg" alt="Potret Laud dan Juli hari pertama di Bandung" loading="lazy" />
+              <div class="photo-placeholder ph-ocean" aria-hidden="true">
+                <svg viewBox="0 0 240 260" fill="none">
+                  <rect width="240" height="260" fill="#DFEEF8" />
+                  <circle cx="176" cy="68" r="24" fill="#F8EED8" />
+                  <path d="M0 176c45-28 90 12 135-10s70-6 105-24v118H0v-84z" fill="#9BC2DC" />
+                  <path d="M0 202c52-20 100 14 148-6s62 6 92-12v76H0v-58z" fill="#6F9FBF" />
+                  <circle cx="96" cy="116" r="18" stroke="#2D5270" stroke-width="3.2" fill="#F3F9FD"
+                    fill-opacity="0.7" />
+                  <circle cx="144" cy="116" r="18" stroke="#2D5270" stroke-width="3.2" fill="#F3F9FD"
+                    fill-opacity="0.7" />
+                  <path d="M114 114c4-5 8-5 12 0" stroke="#2D5270" stroke-width="3.2" stroke-linecap="round" />
+                  <path d="M68 111l10 4M172 111l-10 4" stroke="#2D5270" stroke-width="3" stroke-linecap="round" />
+                </svg>
+                <span>foto-1.jpg</span>
+              </div>
+            </div>
+            <figcaption class="polaroid-caption">Akhirnya ketemu di Bandung</figcaption>
+          </figure>
+
+          <!-- Foto 2 -->
+          <figure class="polaroid tilt-right reveal" data-index="1"
+            data-caption="Liburan tiga hari mungkin singkat, tapi setiap sudut Bandung terasa lebih hangat karena dijalani bareng kamu."
+            data-tag="Hari 02" tabindex="0" role="button" aria-label="Buka potret hari kedua di Bandung">
+            <span class="polaroid-tape" aria-hidden="true"></span>
+            <div class="polaroid-frame">
+              <img src="assets/images/foto-2.jpg" alt="Potret Laud dan Juli hari kedua di Bandung" loading="lazy" />
+              <div class="photo-placeholder ph-sky" aria-hidden="true">
+                <svg viewBox="0 0 240 260" fill="none">
+                  <rect width="240" height="260" fill="#E6F2FA" />
+                  <ellipse cx="76" cy="84" rx="44" ry="18" fill="#FFFFFF" opacity="0.8" />
+                  <ellipse cx="168" cy="118" rx="38" ry="15" fill="#FFFFFF" opacity="0.7" />
+                  <path d="M74 176l98-48-28 74-24-22-46-4z" fill="#89B5D2" stroke="#2D5270" stroke-width="2.5"
+                    stroke-linejoin="round" />
+                  <path d="M172 128l-52 52" stroke="#2D5270" stroke-width="2" stroke-linecap="round" />
+                  <path d="M48 208c20-12 46-12 72-8" stroke="#6E9FBF" stroke-width="2" stroke-dasharray="5 5"
+                    stroke-linecap="round" />
+                </svg>
+                <span>foto-2.jpg</span>
+              </div>
+            </div>
+            <figcaption class="polaroid-caption">Cerita &amp; tawa di sejuknya Bandung</figcaption>
+          </figure>
+
+          <!-- Foto 3 -->
+          <figure class="polaroid tilt-left-sm reveal" data-index="2"
+            data-caption="Waktu selalu terasa cepat kalau lagi sama kamu. Setiap menit di hari terakhir rasanya pengin ditahan sedikit lebih lama."
+            data-tag="Hari 03" tabindex="0" role="button" aria-label="Buka potret hari ketiga di Bandung">
+            <span class="polaroid-tape" aria-hidden="true"></span>
+            <div class="polaroid-frame">
+              <img src="assets/images/foto-3.jpg" alt="Potret Laud dan Juli hari ketiga di Bandung" loading="lazy" />
+              <div class="photo-placeholder ph-twilight" aria-hidden="true">
+                <svg viewBox="0 0 240 260" fill="none">
+                  <rect width="240" height="260" fill="#D5E7F4" />
+                  <path d="M150 64a24 24 0 1 0 22 36 20 20 0 1 1-22-36z" fill="#FBF2DA" />
+                  <circle cx="72" cy="70" r="2.5" fill="#FFFFFF" />
+                  <circle cx="102" cy="52" r="2" fill="#FFFFFF" />
+                  <circle cx="62" cy="112" r="2" fill="#FFF7DF" />
+                  <path d="M0 184c48-22 96 14 148-6s64 4 92-12v94H0v-76z" fill="#78A6C7" />
+                  <path d="M0 212c56-18 110 12 162-6s54 4 78-8v62H0v-48z" fill="#4B7B9E" />
+                </svg>
+                <span>foto-3.jpg</span>
+              </div>
+            </div>
+            <figcaption class="polaroid-caption">Tiga hari yang terasa terlalu cepat</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- BEKAL SEMANGAT SKRIPSI -->
+    <section id="semangat" class="skripsi-section" aria-labelledby="skripsi-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">BAB BERIKUTNYA</span>
+          <h2 id="skripsi-title">Bekal Semangat Skripsi</h2>
+          <p class="section-desc">
+            Ambil satu kartu penyemangat setiap kali butuh jeda, dan centang pengingat kecil di sampingnya.
+          </p>
+        </div>
+
+        <div class="skripsi-grid">
+          <!-- Kartu Toples Semangat Interaktif -->
+          <div class="jar-card reveal">
+            <div class="jar-top">
+              <span class="jar-pill">KARTU PENYEMANGAT</span>
+              <span class="jar-index" id="cheer-index">1 / 8</span>
+            </div>
+            <div class="cheer-display" id="cheer-display" aria-live="polite">
+              <p class="cheer-emoji" id="cheer-tag">Pengingat lembut</p>
+              <h3 id="cheer-message">
+                Tidak apa-apa mulai dari satu kalimat dulu. Yang penting jalan, bukan harus sempurna hari ini.
+              </h3>
+            </div>
+            <button type="button" class="btn btn-primary btn-block" id="btn-next-cheer">
+              Ambil Semangat Lainnya ✦
+            </button>
+          </div>
+
+          <!-- Checklist Lucu & Realistis -->
+          <div class="checklist-card reveal">
+            <div class="checklist-head">
+              <h3>Janji Kecil Selama Skripsi</h3>
+              <span id="checklist-progress">0/4 selesai</span>
+            </div>
+            <ul class="cheer-checklist" id="cheer-checklist">
+              <li>
+                <label>
+                  <input type="checkbox" class="cheer-check" />
+                  <span class="check-box" aria-hidden="true"></span>
+                  <span class="check-text">Istirahat cukup setelah capek P3K</span>
+                </label>
+              </li>
+              <li>
+                <label>
+                  <input type="checkbox" class="cheer-check" />
+                  <span class="check-box" aria-hidden="true"></span>
+                  <span class="check-text">Minum air putih & lepas kacamata sejenak</span>
+                </label>
+              </li>
+              <li>
+                <label>
+                  <input type="checkbox" class="cheer-check" />
+                  <span class="check-box" aria-hidden="true"></span>
+                  <span class="check-text">Rayakan progres kecil meski cuma setengah halaman</span>
+                </label>
+              </li>
+              <li>
+                <label>
+                  <input type="checkbox" class="cheer-check" />
+                  <span class="check-box" aria-hidden="true"></span>
+                  <span class="check-text">Kabarin aku kalau butuh teman cerita atau ngopi</span>
+                </label>
+              </li>
+            </ul>
+            <p class="checklist-note" id="checklist-note">
+              Ketuk kotaknya kalau sudah setuju ya, Juli.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-glasses" aria-hidden="true">
+        <svg viewBox="0 0 88 36" width="52" height="22" fill="none">
+          <circle cx="24" cy="18" r="12" stroke="currentColor" stroke-width="2.6" />
+          <circle cx="64" cy="18" r="12" stroke="currentColor" stroke-width="2.6" />
+          <path d="M36 16c4-4 12-4 16 0" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" />
+          <path d="M6 14l6 3M82 14l-6 3" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" />
+        </svg>
+      </div>
+      <p class="footer-main">
+        Dibuat khusus oleh Laud untuk <strong>Juli, Si Perempuan Berkacamata Teduh</strong> 🌊👓✨
+      </p>
+      <p class="footer-sub">
+        Selamat menuntaskan mata kuliah wajib P3K sebagai syarat kelulusan di Universitas Pendidikan Indonesia •
+        Semangat menuju skripsi!
+      </p>
+      <div class="footer-links">
+        <a href="#top">Kembali ke atas</a>
+        <span>•</span>
+        <a href="#langit-bintang" id="footer-meteor-link">Hujan bintang lagi</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Pemutar Musik Mengambang (Ringkas & Tidak Mengganggu) -->
+  <div class="music-player" id="music-player" data-song-title="Lagu Spesial untuk Juli">
+    <audio id="bg-audio" preload="auto" loop>
+      <source src="assets/audio/lagu.mp3" type="audio/mpeg" />
+    </audio>
+    <button type="button" class="music-toggle" id="music-toggle" aria-label="Putar atau jeda musik latar"
+      aria-pressed="false">
+      <span class="music-eq" aria-hidden="true">
+        <i></i><i></i><i></i>
+      </span>
+      <span class="music-icon-play" aria-hidden="true">
+        <svg viewBox="0 0 20 20" width="16" height="16" fill="currentColor">
+          <path d="M6 4.5l10 5.5-10 5.5v-11z" />
+        </svg>
+      </span>
+      <span class="music-label" id="music-label">Putar Musik</span>
+    </button>
+    <span class="music-hint" id="music-hint" hidden></span>
+  </div>
+
+  <!-- Lightbox Modal Galeri Foto -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Pratinjau foto" hidden>
+    <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Tutup pratinjau">×</button>
+    <button type="button" class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Foto sebelumnya">‹</button>
+    <div class="lightbox-content">
+      <div class="lightbox-media" id="lightbox-media"></div>
+      <div class="lightbox-meta">
+        <span id="lightbox-tag"></span>
+        <p id="lightbox-caption"></p>
+      </div>
+    </div>
+    <button type="button" class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Foto berikutnya">›</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

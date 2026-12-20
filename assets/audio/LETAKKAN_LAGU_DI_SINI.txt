@@ -1,0 +1,5 @@
+Letakkan lagu pilihanmu di folder ini dengan nama file:
+- lagu.mp3
+
+Format yang disarankan: .mp3 (ukuran di bawah 10 MB agar cepat dimuat).
+Jika ingin mengubah nama file atau judul lagu yang tampil di pemutar musik, silakan edit di index.html (bagian data-song-title) dan script.js (variabel SONG_PATH).
